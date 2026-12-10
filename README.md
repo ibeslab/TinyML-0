@@ -39,7 +39,7 @@ $$
 $$
 
 $$
-\mathbf{y}_q=\operatorname{sat}_8\left(R\left(\frac{M\mathbf{a}}{2^{31-S}}\right)\right),
+\mathbf{y}_q=\mathrm{sat}_8\left(R\left(\frac{M\mathbf{a}}{2^{31-S}}\right)\right),
 \qquad \frac{s_xs_w}{s_y}\approx\frac{M}{2^{31-S}}.
 $$
 
